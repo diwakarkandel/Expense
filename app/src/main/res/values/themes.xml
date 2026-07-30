@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.LabExam" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.LabExam" parent="Base.Theme.LabExam" />
+
+    <style name="TextAppearance.Expense.Amount" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:textSize">@dimen/text_size_large</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/total_amount_text</item>
+    </style>
+
+    <style name="TextAppearance.Expense.Label" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Expense.Value" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textSize">@dimen/text_size_medium</item>
+    </style>
+</resources>

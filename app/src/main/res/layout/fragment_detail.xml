@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_screen">
+
+        <TextView
+            android:id="@+id/tv_detail_amount"
+            style="@style/TextAppearance.Expense.Amount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_screen"
+            android:hint="@string/hint_amount" />
+
+        <TextView
+            style="@style/TextAppearance.Expense.Label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_category" />
+
+        <TextView
+            android:id="@+id/tv_detail_category"
+            style="@style/TextAppearance.Expense.Value"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_field_gap"
+            android:hint="@string/hint_category" />
+
+        <TextView
+            style="@style/TextAppearance.Expense.Label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_date" />
+
+        <TextView
+            android:id="@+id/tv_detail_date"
+            style="@style/TextAppearance.Expense.Value"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_field_gap"
+            android:hint="@string/hint_date" />
+
+        <TextView
+            style="@style/TextAppearance.Expense.Label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_note" />
+
+        <TextView
+            android:id="@+id/tv_detail_note"
+            style="@style/TextAppearance.Expense.Value"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_screen"
+            android:hint="@string/hint_note" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_edit_expense"
+                style="?attr/materialButtonOutlinedStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/spacing_field_gap"
+                android:layout_weight="1"
+                android:text="@string/btn_edit" />
+
+            <Button
+                android:id="@+id/btn_delete_expense"
+                style="?attr/materialButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/btn_delete" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
